@@ -1,0 +1,4 @@
+Page 1 Title: The Internet
+Page 2 Content: New Window
+Page 2 has now become Page 3 (Google)
+Successfully jumped back to Page 1!

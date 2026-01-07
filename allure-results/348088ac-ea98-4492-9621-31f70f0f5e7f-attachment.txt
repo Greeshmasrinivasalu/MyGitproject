@@ -1,0 +1,6 @@
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 7989,
+  [Symbol(trigger_async_id_symbol)]: 7912,
+  [Symbol(kResourceStore)]: undefined
+}

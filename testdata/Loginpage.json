@@ -1,0 +1,8 @@
+{
+    "userName" : "standard_user",
+    "password" : "secret_sauce",
+    "productsToBuy" : ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+    "firstName" :"greeshma",
+    "lastname" : "Pandhiti",
+    "postalcode": "chennai-5"
+}

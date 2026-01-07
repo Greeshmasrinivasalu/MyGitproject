@@ -1,0 +1,11 @@
+{
+    "validUsername" : "student",
+    "validPassword" : "Password123",
+    "invalidUsername" : "studen",
+    "invalidPassword" : "password1234",
+     "successMessage" : "Congratulations student. You successfully logged in!",
+     "homeurl" :"https://practicetestautomation.com/logged-in-successfully/",
+     "incorrectUsernameerror" :"Your username is invalid",
+     "incorrectPassworderror" : "Your password is invalid"
+
+}

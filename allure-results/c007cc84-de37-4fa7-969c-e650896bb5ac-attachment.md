@@ -1,0 +1,136 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "main navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - link "letcode" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "letcode" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - link "Work-Space" [ref=e10] [cursor=pointer]:
+              - /url: /test
+            - generic [ref=e12] [cursor=pointer]: Products
+            - generic [ref=e14] [cursor=pointer]: Grooming
+            - link "Courses" [ref=e15] [cursor=pointer]:
+              - /url: /courses
+            - link "Contact" [ref=e16] [cursor=pointer]:
+              - /url: /contact
+          - button "" [ref=e20] [cursor=pointer]:
+            - generic [ref=e22]: 
+    - generic [ref=e23]:
+      - heading "Input" [level=1] [ref=e26]
+      - generic [ref=e29]:
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]: Enter your full Name
+            - textbox "Enter first & last name" [ref=e36]
+          - generic [ref=e37]:
+            - generic [ref=e38]: Append a text and press keyboard tab
+            - textbox "Enter" [ref=e40]:
+              - /placeholder: "Enter "
+              - text: I am good
+          - generic [ref=e41]:
+            - generic [ref=e42]: What is inside the text box
+            - textbox "Enter" [ref=e44]:
+              - /placeholder: "Enter "
+              - text: ortonikc
+          - generic [ref=e45]:
+            - generic [ref=e46]: Clear the text
+            - textbox "Enter" [ref=e48]:
+              - /placeholder: "Enter "
+              - text: Koushik Chatterjee
+          - generic [ref=e49]:
+            - generic [ref=e50]: Confirm edit field is disabled
+            - textbox "Enter" [disabled] [ref=e52]
+          - generic [ref=e53]:
+            - generic [ref=e54]: Confirm text is readonly
+            - textbox [ref=e56]: This text is readonly
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - paragraph [ref=e61]: Insight
+            - generic [ref=e64] [cursor=pointer]: 
+          - generic [ref=e66]:
+            - text: On completion of this exercise, you can learn the following concepts.
+            - list [ref=e67]:
+              - listitem [ref=e68]: sendKeys()
+              - listitem [ref=e69]: Keyboard TAB
+              - listitem [ref=e70]: getAttribute()
+              - listitem [ref=e71]: clear()
+              - listitem [ref=e72]: isEnabled()
+          - iframe [ref=e76]:
+            - generic [ref=f12e2]:
+              - link:
+                - /url: /channel/UCNcnqL0P17hISKlOxTjkJ0g
+                - img [ref=f12e6] [cursor=pointer]
+              - link "LetCode with Koushik" [ref=f12e7] [cursor=pointer]:
+                - /url: /channel/UCNcnqL0P17hISKlOxTjkJ0g
+              - generic [ref=f12e8]:
+                - button "YouTube" [ref=f12e9] [cursor=pointer]:
+                  - generic "YouTube" [ref=f12e11]
+                - button "41K" [ref=f12e12]
+          - button "Watch tutorial" [ref=e78] [cursor=pointer]
+        - generic [ref=e79]:
+          - generic:
+            - generic:
+              - generic:
+                - insertion
+      - generic [ref=e81]:
+        - generic:
+          - generic:
+            - generic:
+              - insertion
+    - contentinfo [ref=e83]:
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - paragraph [ref=e87]: LetCode by Koushik Chatterjee
+          - paragraph [ref=e88]: Empowering Test Automation Engineers through learning
+        - paragraph [ref=e90]:
+          - text: © 2025 LetCode | Created by
+          - link "Koushik Chatterjee" [ref=e91] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/ortoni/
+          - text: "&"
+          - link "Bollineni Lakshmi Yaswanth" [ref=e92] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/bollineni-lakshmi-yaswanth-14472a199
+  - insertion [ref=e93]:
+    - iframe [ref=e96]:
+      - iframe [ref=f4e1]:
+        - generic [ref=f5e2]:
+          - iframe [ref=f5e5]:
+            - generic [active] [ref=f8e1]:
+              - img [ref=f8e3]
+              - generic [ref=f8e4]:
+                - img [ref=f8e9]
+                - generic [ref=f8e11]:
+                  - generic [ref=f8e12]:
+                    - text: Show clients you mean business.
+                    - generic [ref=f8e13]: Get
+                    - generic [ref=f8e14]: a
+                  - generic [ref=f8e15]:
+                    - generic [ref=f8e16]: branded
+                    - generic [ref=f8e17]: email
+                    - generic [ref=f8e18]: address
+                    - text: for everyone on
+                  - generic [ref=f8e19]: your team.
+                - generic [ref=f8e21] [cursor=pointer]:
+                  - img [ref=f8e22]
+                  - img [ref=f8e25]
+                  - generic [ref=f8e28]: Sign up
+                - generic:
+                  - img
+              - img
+          - generic [ref=f5e6]:
+            - generic:
+              - img [ref=f5e10] [cursor=pointer]
+              - button [ref=f5e12] [cursor=pointer]:
+                - img [ref=f5e13]
+  - generic [ref=e97]:
+    - generic [ref=e98] [cursor=pointer]:
+      - img [ref=e100]
+      - link "Go to shopping options for Test automation" [ref=e102]: Test automation
+    - button "Close shopping anchor" [ref=e103]
+  - iframe [ref=e105]:
+    
+```
